@@ -44,8 +44,6 @@ DEFAULT_RANKS = [
     (8, "Second Lieutenant", None, 80, "", 1),
     (9, "First Lieutenant", None, 90, "", 1),
     (10, "Captain", None, 100, "", 1),
-    (11, "Major", None, 110, "", 1),
-    (12, "Lieutenant Colonel", None, 120, "", 1),
 ]
 
 COLOR_MAIN = discord.Color.blurple()
